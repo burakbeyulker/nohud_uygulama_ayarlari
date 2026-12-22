@@ -9,7 +9,7 @@
   "duyuru_sadece_yenilenenlere": true,
   "duyuru_dugme": "",
   "duyuru_baglanti": "",
-  "ai_kapali": false,
+  "ai_kapali": true,
   "ai_kapali_mesaji": "",
   "min_surum": "1.0.9",
   "son_surum_kodu": 94,
